@@ -4,7 +4,7 @@ Frontend
   1. First version with no JS
   1. CSS+LESS - static finder for less files for development
   1. bootstrap
-  1. HTML Tidy checked [edit 2013-02-15: no good html5 validator, tidy doesn't support html5 yet, this is suspened]
+  1. HTML Tidy checked
   1. Google Analytics
 
 
