@@ -1,10 +1,10 @@
 # Hero
 ## Goals/Hero
-Saleor is a Django eCommerce built on Satchless
+Saleor is a forkable Django store powered by Satchless
 
 * Lightweight
-* Performance focused (single-query philosophy)
-* Built for developers
+* Performant
+* Customizable
 
 ## Main features
 * Designed with easy and sensible customization in mind (powerful checkout flow)
