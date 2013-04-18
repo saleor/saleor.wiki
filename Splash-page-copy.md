@@ -8,8 +8,8 @@ Saleor is a Django eCommerce built on Satchless
 
 ## Main features
 * Designed with easy and sensible customization in mind (powerful checkout flow)
-* Built with easy future upgrades in mind (clear separation between forkable code and usage of smaller libraries)
-* Everything should be a single query (in-session Basket, Product class)
+* Built with easy upgrading process in mind (clear separation between forkable code and usage of smaller libraries)
+* Everything should be a single query philosophy (in-session Basket, Product class)
 * SEO friendly (Schema support)
 * Default templates built with Bootstrap
 
@@ -18,11 +18,10 @@ Saleor is a Django eCommerce built on Satchless
 * Further support for easy upgrading process (separation of per-project code from generic tier)
 * Beautiful and highly usable Dashboard as a standalone non-required sub-project
 * More eCommerce features including:
-  * collaborative intelligence features (recommendations, user- and context-centered shopping)
+  * collaborative intelligence (recommendations, user- and context-centered shopping)
   * reports
   * discounts and promotions support
 * optional E-A-V product model
-
 
 ## Requirements
 Python 2.6, Django 1.5, requests, satchless, django-prices, django-payments
