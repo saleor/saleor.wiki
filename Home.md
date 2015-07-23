@@ -1,5 +1,5 @@
 Usage
-=====
+-----
 
 1. Use `django-admin.py` to start a new project using Saleor as template:
 
@@ -43,12 +43,12 @@ Usage
   ```
 
 Convenience utils
-=================
+-----------------
 
 There is a shortcut to ``python manage.py`` command. Just use ``saleor``.
 
 
 Tests
-=====
+-----
 
 To run the test suite use `./setup.py test` or `pytest`.
