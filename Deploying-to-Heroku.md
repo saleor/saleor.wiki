@@ -9,7 +9,7 @@ First steps
 Storing assets on Amazon S3
 ---------------------------
 
-Heroku's storage is volatile. This means that all instances of your application will have separate disks and will lose all changes made to the local disk each time the application restarts.
+Heroku's storage is volatile. This means that all instances of your application will have separate disks and will lose all changes made to the local disk each time the application is restarted.
 
 Configure S3 for serving media files:
 
