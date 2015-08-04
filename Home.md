@@ -42,12 +42,6 @@ Usage
   $ ./node_modules/.bin/grunt
   ```
 
-Convenience utils
------------------
-
-There is a shortcut to ``python manage.py`` command. Just use ``saleor``.
-
-
 Tests
 -----
 
