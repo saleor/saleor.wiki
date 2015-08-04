@@ -1,0 +1,16 @@
+Facebook
+--------
+
+1. A verified Facebook account is required.
+2. You need [register as a developer](https://developers.facebook.com/) on Facebook in order to add a new app.
+3. You can retrieve `App ID` and `App Secret` in your freshly created app's Settings tab.
+4. Export `FACEBOOK_APP_ID` and `FACEBOOK_SECRET` as environmental variables with app's credentials as their values.
+
+
+Google
+------
+
+1. A Google account is required.
+2. First you need to [create a Google Developers Console project and client ID](https://developers.google.com/identity/sign-in/web/devconsole-project).
+3. Make sure you provide Redirect URI that follows http://CANONICAL_HOSTNAME/account/oauth_callback/google/ pattern.
+4. Obtained Client ID and Client secret need to be exported as environment variables - GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET respectively.
