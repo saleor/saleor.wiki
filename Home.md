@@ -45,4 +45,4 @@ Usage
 Tests
 -----
 
-To run the test suite use `./setup.py test` or `pytest`.
+To run the test suite use `./setup.py test` or `py.test`.
