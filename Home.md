@@ -17,7 +17,7 @@ Usage
 3. Install it in development mode:
 
    ```
-   $ python setup.py develop
+   $ pip install -e .
    ```
    (For production use `python setup.py install` instead.)
 
