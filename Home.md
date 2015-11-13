@@ -29,7 +29,9 @@ Usage
 
    `saleor` is a shortcut for running `python manage.py` so you can use it to execute all management commands.
 
-5. Install frontend dependencies:
+5. Install frontend dependencies.
+
+   :warning: This step requires that you have Node.js installed and working. On Debian and Ubuntu systems you will also need to install the `nodejs-legacy` package.
 
    ```
    $ npm install
