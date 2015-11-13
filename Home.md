@@ -1,5 +1,5 @@
-Usage
------
+Installation
+------------
 
 1. Use `django-admin.py` to start a new project using Saleor as template:
 
@@ -31,7 +31,7 @@ Usage
 
 5. Install frontend dependencies.
 
-   :warning: This step requires that you have Node.js installed and working. On Debian and Ubuntu systems you will also need to install the `nodejs-legacy` package.
+   :warning: This step requires that you have Node.js installed. On Debian and Ubuntu systems you will also need to install the `nodejs-legacy` package.
 
    ```
    $ npm install
