@@ -14,20 +14,17 @@ Installation
    $ cd myproject/
    ```
 
-3. Install it in development mode:
+3. Install all dependencies:
 
    ```
-   $ pip install -e .
+   $ pip install -r requirements.txt
    ```
-   (For production use `python setup.py install` instead.)
 
 4. Prepare the database:
 
    ```
-   $ saleor syncdb
+   $ python manage.py migrate
    ```
-
-   `saleor` is a shortcut for running `python manage.py` so you can use it to execute all management commands.
 
 5. Install front-end dependencies.
 
