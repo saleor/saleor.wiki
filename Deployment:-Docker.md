@@ -1,10 +1,10 @@
 ## Local prerequisites
 
-Docker and [docker-compose](https://docs.docker.com/compose/install/) is required to be installed. 
+You will need to install Docker and [docker-compose](https://docs.docker.com/compose/install/) before performing the following steps.
 
 ## Usage 
 
-1. Build `Saleor` with Compose
+1. Build `Saleor` with `docker-compose`
     ```
     $ docker-compose build
     ```
