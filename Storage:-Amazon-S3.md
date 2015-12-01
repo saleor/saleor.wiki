@@ -1,6 +1,3 @@
-Storing assets on Amazon S3
----------------------------
-
 Set the following environment variables to use S3 to store and serve media files:
 
 ```
