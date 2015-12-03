@@ -1,17 +1,16 @@
 Installation
 ------------
 
-1. Use `django-admin.py` to start a new project using Saleor as template:
+1. Clone the repository (or use your fork):
 
    ```
-   $ django-admin.py startproject \
-   --template=https://github.com/mirumee/saleor/archive/master.zip myproject
+   $ git clone https://github.com/mirumee/saleor.git
    ```
 
 2. Enter the directory:
 
    ```
-   $ cd myproject/
+   $ cd saleor/
    ```
 
 3. Install all dependencies:
