@@ -32,7 +32,6 @@ Installation
 
    ```
    $ npm install
-   $ ./node_modules/.bin/bower install 
    ```
    
 6. Prepare assets:
