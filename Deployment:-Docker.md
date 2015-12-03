@@ -18,7 +18,6 @@ You will need to install Docker and [docker-compose](https://docs.docker.com/com
 3. Install front-end dependencies
     ```
     $ docker-compose run web npm install
-    $ docker-compose run web bower install
     $ docker-compose run web grunt
     ```
 
