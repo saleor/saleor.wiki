@@ -27,7 +27,7 @@ Installation
 
 5. Install front-end dependencies.
 
-   :warning: This step requires that you have Node.js installed. On Debian and Ubuntu systems you will also need to install the `nodejs-legacy` package.
+   > :warning: This step requires that you have Node.js installed. On Debian and Ubuntu systems you will also need to install the `nodejs-legacy` package.
 
    ```
    $ npm install
