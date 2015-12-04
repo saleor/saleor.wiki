@@ -14,7 +14,7 @@ You will need to install Docker and [docker-compose](https://docs.docker.com/com
     $ docker-compose run web python manage.py migrate
     $ docker-compose run web python manage.py populatedb --createsuperuser
     ```
-    The `--createsuperuser` switch creates an admin acccount for `admin@example.com` with the password set to `admin`.
+    The `--createsuperuser` switch creates an admin account for `admin@example.com` with the password set to `admin`.
 
 3. Install front-end dependencies
     ```
