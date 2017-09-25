@@ -1,7 +1,7 @@
 Roadmap:
 - Bumping third-party dependencies
 - Iteration on coding conventions and naming consistency
-- Replacing the dynamic category page with a static Django-based view. Dynamic page powered by GraphQL API will be kept for demo-shop purposes on separate branch. Current GraphQL client library (Relay) will be replaced with [https://github.com/apollographql/apollo-client](Apollo Client).
+- Replacing the dynamic category page with a static Django-based view. Dynamic page powered by GraphQL API will be kept for demo-shop purposes on separate branch. Current GraphQL client library (Relay) will be replaced with [Apollo Client](https://github.com/apollographql/apollo-client).
 - New payments API - dropping integration with [django-payments](https://github.com/mirumee/django-payments) and replacing it with new saleor.payments module with support for Apple Pay, Braintree, Cybersource, Paypal and Payment Request API.
 - Single-page checkout
 - New dashboard features:
