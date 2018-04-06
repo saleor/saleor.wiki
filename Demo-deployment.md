@@ -17,14 +17,14 @@ Prerequisites:
     - category pages are rendered in React
     - superuser credentials are rendered in the login form
 
-4. Tag the `demo` branch with the same version as on `master`, but with the `demo/` prefix:
+4. Tag the `demo` branch with the version corresponding to `master` (note the `demo/` prefix):
 
     ```console
     $ git tag demo/<version>
     $ git push origin demo --tags demo/<version>
     ```
 
-    Pushing a tag with `demo/` prefix triggers application build on CircleCI. After a successful build, an application image is pushed to DockerHub.
+    Pushing a tag with `demo/` prefix triggers application build on [CircleCi](https://circleci.com/gh/mirumee/saleor). After a successful build, an application image is pushed to DockerHub. **This is required to deploy the new demo.**
 
 5. When CircleCI build is done, go to your local clone of `saleor-demo` repository and deploy the application:
 
