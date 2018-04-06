@@ -26,7 +26,7 @@ Prerequisites:
 
     Pushing a tag with `demo/` prefix triggers application build on [CircleCi](https://circleci.com/gh/mirumee/saleor). After a successful build, an application image is pushed to DockerHub. **This is required to deploy the new demo.**
 
-5. When CircleCI build is done, go to your local clone of `saleor-demo` repository and deploy the application:
+5. When CircleCI build is done, go to your local clone of `saleor-demo` repository which contains configuration for the deployment. From there, run the following command to deploy the app:
 
     ```console
     $ eb deploy
