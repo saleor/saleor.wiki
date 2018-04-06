@@ -12,7 +12,11 @@ Prerequisites:
     $ git push origin master --tags <version>
     ```
 
-3. Checkout to the `demo` branch and rebase it with `master`.
+3. Checkout to the `demo` branch and update it to include changes from `master` (e.g. by merging `master` into `demo`). Since `demo` differs from `master` there may be conflicts to resolve. Changes specific only to `demo` are:
+    - obfuscation of customers data (addresses and emails) in both storefront and the dashboard
+    - category pages are rendered in React
+    - superuser credentials are rendered in the login form
+
 4. Tag the `demo` branch with the same version as on `master`, but with the `demo/` prefix:
 
     ```console
