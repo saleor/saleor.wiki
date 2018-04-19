@@ -1,1 +1,0 @@
-For the current roadmap, please see [this](https://github.com/mirumee/saleor/projects/6) GitHub project.
