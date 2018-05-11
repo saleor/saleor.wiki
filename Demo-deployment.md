@@ -1,5 +1,5 @@
 Prerequisites:
-- Cloned [Salor](https://github.com/mirumee/saleor) repository
+- Cloned [Saleor](https://github.com/mirumee/saleor) repository
 - Cloned [https://github.com/mirumee/saleor-demo](saleor-demo) repository
 - Python environment with `awsebcli` installed
 - AWS access keys
